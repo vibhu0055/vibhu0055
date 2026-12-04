@@ -16,7 +16,6 @@
 
 Full-stack developer building practical web applications and exploring **AI/ML**.
 
-Currently pursuing **PGCP-AI at C-DAC ACTS**.
 
 ## Projects
 
