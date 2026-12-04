@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35856536/README.md)
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,55:1E3A8A,100:2563EB&height=190&section=header&text=Vinayak%20Kotwal&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Exploring%20AI%2FML&descAlignY=62&descSize=16" alt="Vinayak Kotwal — Full-Stack Developer" />
@@ -88,8 +87,8 @@ GitHub repository analytics dashboard.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vibhu0055&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vibhu0055&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=vibhu0055&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vibhu0055&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 
 </div>
 
